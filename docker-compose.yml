@@ -1,0 +1,10 @@
+services:
+  tests:
+    build: .
+    container_name: rest-assured-java-api-framework
+    environment:
+      BASE_URL: https://jsonplaceholder.typicode.com
+    volumes:
+      - ./target/allure-results:/app/target/allure-results
+      - ./target/surefire-reports:/app/target/surefire-reports
+      - ./logs:/app/logs

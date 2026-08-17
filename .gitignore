@@ -1,0 +1,13 @@
+target/
+.idea/
+.allure/
+*.iml
+.vscode/
+*.log
+logs/
+allure-results/
+allure-report/
+.env
+.env.*
+.DS_Store
+Thumbs.db
